@@ -19,3 +19,4 @@ from codecon.cl_nlp_pred import cl_nlp_pred
 from codecon.cl_nlp_findtrain import cl_nlp_findtrain
 from codecon.tp_nlp import tp_nlp
 from codecon.gai_nlp import gai_nlp
+from codecon.deep_analysis_agent import deep_analysis_agent

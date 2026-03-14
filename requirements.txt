@@ -16,4 +16,5 @@ gensim
 bertopic
 nltk
 openai
+anthropic
 openpyxl
